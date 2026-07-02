@@ -1,0 +1,16 @@
+# Downloaded corpus data — never commit
+journal_downloads/
+*.pdf
+*.xml
+*.html
+manifest.jsonl
+non_pmc_manifest.jsonl
+pmc_manifest.jsonl
+urls.jsonl
+failed_non_pmc.txt
+
+# Logs and temp
+*.log
+__pycache__/
+*.pyc
+.env
